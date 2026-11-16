@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1794809133738-1fdfe1",
+    "size": 1000000,
+    "createdAt": "2026-11-16T06:05:35.132Z",
+    "sequential": {
+      "available": true,
+      "status": "passed",
+      "timeMs": 514.574,
+      "throughput": 1943360,
+      "correct": true
+    },
+    "openmp": {
+      "available": false,
+      "status": "unavailable",
+      "error": "Not available in current environment."
+    },
+    "gpu": {
+      "available": false,
+      "status": "unavailable",
+      "error": "Not available in current environment."
+    }
+  },
+  {
+    "id": "1794809129457-0ad369",
+    "size": 1000000,
+    "createdAt": "2026-11-16T06:05:30.836Z",
+    "sequential": {
+      "available": true,
+      "status": "passed",
+      "timeMs": 521.63,
+      "throughput": 1917070,
+      "correct": true
+    },
+    "openmp": {
+      "available": false,
+      "status": "unavailable",
+      "error": "Not available in current environment."
+    },
+    "gpu": {
+      "available": false,
+      "status": "unavailable",
+      "error": "Not available in current environment."
+    }
+  },
+  {
+    "id": "1794807185620-ce3bfa",
+    "size": 10000,
+    "createdAt": "2026-11-16T05:33:07.055Z",
+    "sequential": {
+      "available": true,
+      "status": "passed",
+      "timeMs": 4.098,
+      "throughput": 2440210,
+      "correct": true
+    },
+    "openmp": {
+      "available": false,
+      "status": "unavailable",
+      "error": "Not available in current environment."
+    },
+    "gpu": {
+      "available": false,
+      "status": "unavailable",
+      "error": "Not available in current environment."
+    }
+  },
+  {
+    "id": "1794806772844-0ceaf6",
+    "size": 10000,
+    "createdAt": "2026-11-16T05:26:13.682Z",
+    "sequential": {
+      "available": true,
+      "status": "passed",
+      "timeMs": 4.514,
+      "throughput": 2215330,
+      "correct": true
+    },
+    "openmp": {
+      "available": false,
+      "status": "unavailable",
+      "error": "Not available in current environment."
+    },
+    "gpu": {
+      "available": false,
+      "status": "unavailable",
+      "error": "Not available in current environment."
+    }
+  }
+]

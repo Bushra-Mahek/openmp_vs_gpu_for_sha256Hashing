@@ -1,0 +1,9 @@
+{
+  "name": "sha256-parallel-computing-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local API and educational dashboard for the SHA-256 parallel computing benchmark",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

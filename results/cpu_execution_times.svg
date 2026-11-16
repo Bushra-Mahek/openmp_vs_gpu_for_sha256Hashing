@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450" y="28" text-anchor="middle" font-family="Arial" font-size="20">Sequential CPU SHA-256 benchmark</text>
+<line x1="100" y1="430.0" x2="865" y2="430.0" stroke="#ddd"/>
+<text x="88" y="435.0" text-anchor="end" font-family="Arial" font-size="12">0</text>
+<line x1="100" y1="355.0" x2="865" y2="355.0" stroke="#ddd"/>
+<text x="88" y="360.0" text-anchor="end" font-family="Arial" font-size="12">794</text>
+<line x1="100" y1="280.0" x2="865" y2="280.0" stroke="#ddd"/>
+<text x="88" y="285.0" text-anchor="end" font-family="Arial" font-size="12">1589</text>
+<line x1="100" y1="205.0" x2="865" y2="205.0" stroke="#ddd"/>
+<text x="88" y="210.0" text-anchor="end" font-family="Arial" font-size="12">2383</text>
+<line x1="100" y1="130.0" x2="865" y2="130.0" stroke="#ddd"/>
+<text x="88" y="135.0" text-anchor="end" font-family="Arial" font-size="12">3177</text>
+<line x1="100" y1="55.0" x2="865" y2="55.0" stroke="#ddd"/>
+<text x="88" y="60.0" text-anchor="end" font-family="Arial" font-size="12">3972</text>
+<text x="101.5" y="450" text-anchor="middle" font-family="Arial" font-size="11">10,000</text>
+<text x="115.3" y="450" text-anchor="middle" font-family="Arial" font-size="11">100,000</text>
+<text x="253.0" y="450" text-anchor="middle" font-family="Arial" font-size="11">1,000,000</text>
+<text x="865.0" y="450" text-anchor="middle" font-family="Arial" font-size="11">5,000,000</text>
+<circle cx="101.5" cy="429.7" r="5" fill="#1463a5"/>
+<text x="101.5" y="419.7" text-anchor="middle" font-family="Arial" font-size="12">3.4 ms</text>
+<circle cx="115.3" cy="426.4" r="5" fill="#1463a5"/>
+<text x="115.3" y="416.4" text-anchor="middle" font-family="Arial" font-size="12">38.6 ms</text>
+<circle cx="253.0" cy="387.6" r="5" fill="#1463a5"/>
+<text x="253.0" y="377.6" text-anchor="middle" font-family="Arial" font-size="12">449.4 ms</text>
+<circle cx="865.0" cy="82.8" r="5" fill="#1463a5"/>
+<text x="865.0" y="72.8" text-anchor="middle" font-family="Arial" font-size="12">3677.4 ms</text>
+<polyline points="101.5,429.7 115.3,426.4 253.0,387.6 865.0,82.8" fill="none" stroke="#1463a5" stroke-width="3"/>
+<line x1="100" y1="55" x2="100" y2="430" stroke="#222"/>
+<line x1="100" y1="430" x2="865" y2="430" stroke="#222"/>
+<text x="482.5" y="495" text-anchor="middle" font-family="Arial" font-size="14">Candidates processed</text>
+<text transform="translate(24 242.5) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="14">Average execution time (ms)</text>
+<text x="450" y="495" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">CPU measurements from this machine; no GPU data available</text>
+</svg>
